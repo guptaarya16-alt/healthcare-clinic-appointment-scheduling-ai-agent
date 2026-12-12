@@ -1,0 +1,5 @@
+visit_type,duration_minutes,allowed_specialties
+new_patient,45,
+follow_up,30,
+procedure,60,dermatology;cardiology
+telehealth,20,
